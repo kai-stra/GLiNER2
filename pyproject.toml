@@ -21,4 +21,17 @@ dependencies = [
     "gliner",
 ]
 
+[project.optional-dependencies]
+chinese = ["spacy-pkuseg"]
+japanese = ["sudachipy", "sudachidict-core"]
+korean = ["python-mecab-ko"]
+indic = ["indic-nlp-library"]
+all-languages = [
+    "spacy-pkuseg",
+    "sudachipy",
+    "sudachidict-core",
+    "python-mecab-ko",
+    "indic-nlp-library",
+]
+
 dynamic = ["version"]
